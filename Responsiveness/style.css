@@ -1,0 +1,49 @@
+@font-face{
+  font-family: neue;  
+  /* isse ye hoga ki jab bhi newue waal value use karenge to newmachina wala font call ho jaega */
+  src: url(./NeueMachina-Regular_DQCmjH1st.ttf)
+}
+
+@font-face{
+  font-family: hell;
+  src: url(./NeueMachina-Regular_DQCmjH1st.ttf)
+}
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background-color: black;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 70px;
+
+}
+.nav1{
+  height: 100px;
+  width: 100wh;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-family: neue;
+}
+.nav1 img{
+  height: 70px;
+  width: 70px;
+}
+.logo_text{
+  font-weight:bold;
+  color: white;
+}
+
+.nav2{
+  font-weight: bold;
+  color: white;
+  display:flex;
+  gap: 20px;
+  align-items: center;
+  font-family: neue;
+}
